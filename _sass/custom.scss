@@ -412,3 +412,18 @@ body.contrast-high .goal.reporting-status-item {
 body.contrast-high .goal-stats span.complete {
     background-color: white !important;
 }
+
+/* Capitalize the first letter of disaggregation headings */
+#fields .variable-selector .accessBtn span[aria-hidden="true"] {
+    display: block;
+}
+
+#fields .variable-selector .accessBtn span[aria-hidden="true"]::first-letter {
+    text-transform: uppercase;
+}
+
+/* Capitalize the first letter of chart and table footer headings */
+#selectionChartFooter dt::first-letter,
+#selectionTableFooter dt::first-letter {
+    text-transform: uppercase;
+}
